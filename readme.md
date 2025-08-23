@@ -18,16 +18,16 @@ Ce projet est une application de bureau développée en **JavaFX (Java 1.8/17)**
 ## 🖼️ Aperçu de l'application
 
 ### 🧍 Ajouter un patient
-![Ajouter Patient](images/cap11.PNG)
+![Ajouter Patient](images/AjouterPatient.PNG)
 
 ### 📋 Liste des patients
-![Liste Patients](images/cap2.PNG)
+![Liste Patients](images/.PNG)
 
 ### ➕ Ajouter une consultation
-![Ajouter Consultation](images/cap3.PNG)
+![Ajouter Consultation](images/cap11.PNG)
 
 ### 📄 Liste des consultations
-![Liste Consultations](images/cap4.PNG)
+![Liste Consultations](images/cap2.PNG)
 
 ### 🏠 Page principale
 ![Page Principale](images/cap1.PNG)
@@ -59,4 +59,4 @@ Ce projet est une application de bureau développée en **JavaFX (Java 1.8/17)**
 
 1. Cloner le dépôt :
    ```bash
-   git clone https://github.com/hajargithub/GestionConsultations.git
+   git clone https://github.com/najwamoukhliss/TP_JavaFX_GestionConsultations
