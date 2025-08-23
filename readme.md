@@ -18,19 +18,19 @@ Ce projet est une application de bureau développée en **JavaFX (Java 1.8/17)**
 ## 🖼️ Aperçu de l'application
 
 ### 🧍 Ajouter un patient
-![Ajouter Patient](images/AjouterPatient.PNG)
+![Ajouter Patient](images/Ajouter_Patient.PNG)
 
 ### 📋 Liste des patients
-![Liste Patients](images/.PNG)
+![Liste Patients](images/Liste_Patients.PNG)
 
 ### ➕ Ajouter une consultation
-![Ajouter Consultation](images/cap11.PNG)
+![Ajouter Consultation](images/Ajouter_Consultation.PNG)
 
 ### 📄 Liste des consultations
-![Liste Consultations](images/cap2.PNG)
+![Liste Consultations](images/Liste_Consultations.PNG)
 
 ### 🏠 Page principale
-![Page Principale](images/cap1.PNG)
+![Page Principale](images/Liste_Principale.PNG)
 
 ---
 
